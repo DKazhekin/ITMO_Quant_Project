@@ -1,0 +1,31 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local data, outputs, and checkpoints
+/data/
+/runs/
+/checkpoints/
+/artifacts/
+/.triton/
+
+# Private local notes and plans
+/docs/plans/
+/docs/research/
+/.local/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
